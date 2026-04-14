@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f8fafc;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    font-family: inherit;
+}
+
+button:hover {
+    opacity: 0.95;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+select:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+}
+
+select:hover {
+    border-color: #3b82f6;
+}
+
+a {
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #2563eb !important;
+}
+
+/* Footer enhancements */
+footer a[style*="socialLink"]:hover {
+    background-color: rgba(59, 130, 246, 0.2) !important;
+    color: #60a5fa !important;
+    transform: translateY(-2px);
+}
+
+footer a[style*="footerLink"]:hover span {
+    transform: translateX(4px);
+}
+
+footer a[style*="contactLink"]:hover {
+    color: #60a5fa !important;
+}
+
+footer a[style*="footerBottomLink"]:hover {
+    color: #60a5fa !important;
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+::selection {
+    background-color: #bfdbfe;
+    color: #1e40af;
+}
+
+*:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+
+/* Slide in animation for currency toggle */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Mobile responsive for fixed currency */
+@media (max-width: 768px) {
+    .currency-fixed {
+        position: static !important;
+        margin-bottom: 16px;
+    }
+}
