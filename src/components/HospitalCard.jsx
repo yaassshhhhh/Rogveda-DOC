@@ -171,11 +171,12 @@ const styles = {
     transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
     border: '1px solid #e5e7eb',
     cursor: 'pointer',
+    maxWidth: '100%',
   },
   imageContainer: {
     position: 'relative',
     width: '100%',
-    height: '220px',
+    height: '200px',
     overflow: 'hidden',
   },
   image: {
@@ -221,7 +222,7 @@ const styles = {
     fontSize: '12px',
   },
   content: {
-    padding: '24px',
+    padding: '20px',
   },
   header: {
     display: 'flex',
@@ -230,18 +231,20 @@ const styles = {
     marginBottom: '12px',
   },
   hospitalName: {
-    fontSize: '20px',
+    fontSize: '18px',
     fontWeight: '700',
     color: '#111827',
     marginBottom: '6px',
     lineHeight: '1.3',
+    wordBreak: 'break-word',
   },
   location: {
-    fontSize: '13px',
+    fontSize: '12px',
     color: '#6b7280',
     display: 'flex',
     alignItems: 'center',
     gap: '4px',
+    flexWrap: 'wrap',
   },
   procedureTag: {
     display: 'inline-flex',
@@ -328,17 +331,19 @@ const styles = {
   priceDisplay: {
     display: 'flex',
     alignItems: 'baseline',
-    gap: '8px',
+    gap: '6px',
     marginBottom: '12px',
+    flexWrap: 'wrap',
   },
   price: {
-    fontSize: '32px',
+    fontSize: '28px',
     fontWeight: '800',
     color: '#1e40af',
     lineHeight: '1',
+    wordBreak: 'break-all',
   },
   priceSubtext: {
-    fontSize: '12px',
+    fontSize: '11px',
     color: '#6b7280',
   },
   priceFeatures: {
@@ -353,20 +358,21 @@ const styles = {
   },
   bookButton: {
     width: '100%',
-    padding: '16px',
+    padding: '14px',
     background: 'linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%)',
     color: '#fff',
     border: 'none',
     borderRadius: '12px',
-    fontSize: '16px',
+    fontSize: '15px',
     fontWeight: '700',
     cursor: 'pointer',
     transition: 'all 0.3s',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: '8px',
+    gap: '6px',
     boxShadow: '0 4px 6px -1px rgba(37, 99, 235, 0.3)',
+    whiteSpace: 'nowrap',
   },
   buttonIcon: {
     fontSize: '18px',
@@ -374,20 +380,23 @@ const styles = {
   footer: {
     display: 'flex',
     justifyContent: 'space-around',
-    marginTop: '16px',
-    paddingTop: '16px',
+    marginTop: '14px',
+    paddingTop: '14px',
     borderTop: '1px solid #e5e7eb',
+    gap: '8px',
+    flexWrap: 'wrap',
   },
   footerItem: {
-    fontSize: '12px',
+    fontSize: '11px',
     color: '#6b7280',
     display: 'flex',
     alignItems: 'center',
     gap: '4px',
     fontWeight: '500',
+    whiteSpace: 'nowrap',
   },
   footerIcon: {
-    fontSize: '14px',
+    fontSize: '13px',
   },
 };
 

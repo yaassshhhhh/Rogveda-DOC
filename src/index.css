@@ -73,6 +73,21 @@ footer a[style*="footerBottomLink"]:hover {
     body {
         font-size: 14px;
     }
+
+    html {
+        overflow-x: hidden;
+    }
+
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 13px;
+    }
 }
 
 ::-webkit-scrollbar {

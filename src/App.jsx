@@ -225,7 +225,7 @@ const styles = {
   header: {
     background: 'linear-gradient(135deg, #f5f5dc 0%, #faf8f0 100%)',
     color: '#333',
-    padding: '20px 16px',
+    padding: '16px',
     boxShadow: '0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)',
     position: 'sticky',
     top: 0,
@@ -239,57 +239,62 @@ const styles = {
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
+    flexWrap: 'wrap',
+    gap: '12px',
   },
   logo: {
     display: 'flex',
     alignItems: 'center',
-    gap: '12px',
+    gap: '10px',
   },
   logoIcon: {
-    width: '48px',
-    height: '48px',
+    width: '40px',
+    height: '40px',
     backgroundColor: 'rgba(37, 99, 235, 0.1)',
-    borderRadius: '12px',
+    borderRadius: '10px',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
     backdropFilter: 'blur(10px)',
+    flexShrink: 0,
   },
   title: {
-    fontSize: '24px',
+    fontSize: '20px',
     fontWeight: '700',
     marginBottom: '2px',
     letterSpacing: '0.5px',
     color: '#2563eb',
   },
   tagline: {
-    fontSize: '12px',
+    fontSize: '11px',
     opacity: 0.7,
     fontWeight: '400',
     color: '#666',
   },
   headerActions: {
     display: 'flex',
-    gap: '12px',
+    gap: '8px',
+    flexWrap: 'wrap',
   },
   helpButton: {
-    padding: '8px 16px',
+    padding: '8px 12px',
     backgroundColor: 'rgba(37, 99, 235, 0.1)',
     border: '1px solid rgba(37, 99, 235, 0.2)',
     borderRadius: '8px',
     color: '#2563eb',
-    fontSize: '14px',
+    fontSize: '13px',
     fontWeight: '500',
     cursor: 'pointer',
     backdropFilter: 'blur(10px)',
     display: 'flex',
     alignItems: 'center',
     gap: '6px',
+    whiteSpace: 'nowrap',
   },
   searchBanner: {
     background: 'linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)',
     borderBottom: '1px solid #e5e7eb',
-    padding: '48px 16px',
+    padding: '32px 16px',
     boxShadow: '0 1px 3px rgba(0,0,0,0.05)',
   },
 
@@ -297,9 +302,10 @@ const styles = {
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: '8px',
-    marginBottom: '20px',
-    fontSize: '14px',
+    gap: '6px',
+    marginBottom: '16px',
+    fontSize: '12px',
+    flexWrap: 'wrap',
   },
   breadcrumbItem: {
     color: '#9ca3af',
@@ -307,28 +313,30 @@ const styles = {
   },
   breadcrumbSeparator: {
     color: '#d1d5db',
-    fontSize: '16px',
+    fontSize: '14px',
   },
   breadcrumbActive: {
     color: '#2563eb',
     fontWeight: '600',
   },
   searchTitle: {
-    fontSize: '36px',
+    fontSize: '24px',
     fontWeight: '800',
     color: '#111827',
-    marginBottom: '24px',
+    marginBottom: '20px',
     textAlign: 'center',
     letterSpacing: '-0.5px',
     lineHeight: '1.2',
+    padding: '0 16px',
   },
   searchMeta: {
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: '16px',
+    gap: '12px',
     flexWrap: 'wrap',
-    fontSize: '15px',
+    fontSize: '13px',
+    padding: '0 8px',
   },
   resultCount: {
     color: '#374151',
@@ -336,7 +344,7 @@ const styles = {
     display: 'flex',
     alignItems: 'center',
     gap: '6px',
-    padding: '8px 16px',
+    padding: '6px 12px',
     backgroundColor: '#eff6ff',
     borderRadius: '20px',
     border: '1px solid #dbeafe',
@@ -344,26 +352,28 @@ const styles = {
   resultNumber: {
     color: '#2563eb',
     fontWeight: '800',
-    fontSize: '18px',
+    fontSize: '16px',
   },
   metaSeparator: {
     color: '#d1d5db',
     fontSize: '6px',
+    display: 'none',
   },
   metaItem: {
     color: '#6b7280',
     fontWeight: '500',
     display: 'flex',
     alignItems: 'center',
-    gap: '6px',
-    padding: '8px 16px',
+    gap: '4px',
+    padding: '6px 12px',
     backgroundColor: '#f9fafb',
     borderRadius: '20px',
     border: '1px solid #e5e7eb',
+    fontSize: '12px',
   },
   main: {
     flex: 1,
-    padding: '32px 16px',
+    padding: '24px 16px',
   },
   container: {
     maxWidth: '1200px',
@@ -371,60 +381,63 @@ const styles = {
   },
   grid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))',
-    gap: '24px',
-    marginBottom: '48px',
+    gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 340px), 1fr))',
+    gap: '20px',
+    marginBottom: '40px',
   },
   trustBanner: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
-    gap: '24px',
-    padding: '32px',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))',
+    gap: '20px',
+    padding: '24px 20px',
     backgroundColor: '#fff',
     borderRadius: '16px',
     boxShadow: '0 1px 3px rgba(0,0,0,0.1)',
-    marginTop: '32px',
+    marginTop: '24px',
   },
   trustItem: {
     display: 'flex',
     alignItems: 'center',
-    gap: '16px',
+    gap: '12px',
+    flexDirection: 'column',
+    textAlign: 'center',
   },
   trustIcon: {
-    fontSize: '32px',
-    width: '56px',
-    height: '56px',
+    fontSize: '28px',
+    width: '48px',
+    height: '48px',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: '#eff6ff',
     borderRadius: '12px',
+    flexShrink: 0,
   },
   trustText: {
     flex: 1,
   },
   trustTitle: {
-    fontSize: '16px',
+    fontSize: '14px',
     fontWeight: '600',
     color: '#111827',
     marginBottom: '4px',
   },
   trustDesc: {
-    fontSize: '13px',
+    fontSize: '12px',
     color: '#6b7280',
   },
   footer: {
     background: 'linear-gradient(180deg, #111827 0%, #1f2937 100%)',
     color: '#fff',
-    padding: '64px 16px 24px',
+    padding: '48px 16px 20px',
     marginTop: 'auto',
     borderTop: '1px solid #374151',
   },
   footerContent: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-    gap: '40px',
-    marginBottom: '48px',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))',
+    gap: '32px',
+    marginBottom: '32px',
   },
   footerSection: {
     display: 'flex',
@@ -538,25 +551,30 @@ const styles = {
     color: '#9ca3af',
   },
   footerBottom: {
-    paddingTop: '32px',
+    paddingTop: '24px',
     borderTop: '1px solid #374151',
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
     flexWrap: 'wrap',
-    gap: '16px',
+    gap: '12px',
+    textAlign: 'center',
   },
   copyright: {
-    fontSize: '14px',
+    fontSize: '13px',
     color: '#6b7280',
+    width: '100%',
   },
   footerBottomLinks: {
     display: 'flex',
     alignItems: 'center',
     gap: '12px',
+    width: '100%',
+    justifyContent: 'center',
+    flexWrap: 'wrap',
   },
   footerBottomLink: {
-    fontSize: '13px',
+    fontSize: '12px',
     color: '#9ca3af',
     textDecoration: 'none',
     transition: 'color 0.2s ease',
@@ -565,5 +583,36 @@ const styles = {
     color: '#4b5563',
   },
 };
+
+// Media queries via window resize
+if (typeof window !== 'undefined') {
+  const updateStyles = () => {
+    const width = window.innerWidth;
+    
+    if (width >= 768) {
+      styles.searchTitle.fontSize = '36px';
+      styles.title.fontSize = '24px';
+      styles.logoIcon.width = '48px';
+      styles.logoIcon.height = '48px';
+      styles.searchBanner.padding = '48px 16px';
+      styles.main.padding = '32px 16px';
+      styles.metaSeparator.display = 'block';
+      styles.trustItem.flexDirection = 'row';
+      styles.trustItem.textAlign = 'left';
+      styles.trustIcon.fontSize = '32px';
+      styles.trustIcon.width = '56px';
+      styles.trustIcon.height = '56px';
+      styles.trustBanner.padding = '32px';
+      styles.footer.padding = '64px 16px 24px';
+      styles.footerContent.marginBottom = '48px';
+      styles.footerBottom.paddingTop = '32px';
+      styles.copyright.width = 'auto';
+      styles.footerBottomLinks.width = 'auto';
+    }
+  };
+  
+  window.addEventListener('resize', updateStyles);
+  updateStyles();
+}
 
 export default App;
